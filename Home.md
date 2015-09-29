@@ -1,0 +1,13 @@
+## Introduction:
+
+Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wikipedia.org/wiki/StarOffice) files and it is based on [librevenge](https://sourceforge.net/p/libwpd/wiki/librevenge/) (see [Document Liberation Project](http://www.documentliberation.org/projects/)).
+
+**Note:**
+* actually it is only at the early stages, so it is better to use [http://oooconv.free.fr/oooconv/oooconv_en.html](http://oooconv.free.fr/oooconv/oooconv_en.html).
+
+## Recognized Formats:
+
+1. **.sdc** files: try only to retrieve the sheets' main content:
+* the cells' text, value and formula,
+* the column widths and the row heights,
+* the sheets' name.
