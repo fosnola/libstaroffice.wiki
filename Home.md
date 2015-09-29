@@ -8,6 +8,7 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
 ## Recognized Formats:
 
 1. **.sdc** v3-v5 files: try only to retrieve the sheets' main content:
+
 * the cells' text, value and formula,
 * the column widths and the row heights,
 * the sheets' name.
