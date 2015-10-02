@@ -2,7 +2,7 @@
 
 libstaroffice sources are stored in git. To get them, you can use:
 
-_git clone https://github.com/fosnola/libstaroffice.git_
+    git clone https://github.com/fosnola/libstaroffice.git
 
 or you can browse the source at [https://github.com/fosnola/libstaroffice](https://github.com/fosnola/libstaroffice)
 
@@ -20,11 +20,11 @@ Once the source has been checked out, libstaroffice can be built in usual manner
     make
     make install
 
-Finally(*), if you want also to create ODF documents, you will need:
+Finally(1), if you want also to create ODF documents, you will need:
 * libodfgen ( [https://sourceforge.net/p/libwpd/wiki/libodfgen/ ](https://sourceforge.net/p/libwpd/wiki/libodfgen/ ))
-* writerperfect (git clone git://git.code.sf.net/p/libwpd/writerperfect)
+* writerperfect (git clone git://git.code.sf.net/p/libwpd/writerperfect).
 
-(*) at least, when writerperfect will be updated,
+(1) *at least, when writerperfect will be updated*.
 
 #Debug Tools (low level)
 In general, I add --enable-full-debug to the configure's options. Then when parsing a file, libstaroffice creates some *.ascii files(1) in the current directory which looked like:
