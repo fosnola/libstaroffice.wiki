@@ -5,6 +5,9 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
 **Note:**
 * actually it is only at the early stages, so it is better to use [http://oooconv.free.fr/oooconv/oooconv_en.html](http://oooconv.free.fr/oooconv/oooconv_en.html).
 
+## Developers:
+  see [https://github.com/fosnola/libstaroffice/wiki/Developers](https://github.com/fosnola/libstaroffice/wiki/Developers)
+
 ## Recognized Formats:
 
 1. **.sdc** v3-v5 files: try only to retrieve the sheets' main content:
