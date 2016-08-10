@@ -6,7 +6,7 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
 * actually it is only at the early stages, it may be used to convert:
   * .sdc spreadsheet's files but it still ignores any macros, any embedded charts,
   * .sda/sdg graphic's files,
-  * and basic .sdw files, i.e. it only tries to retrieve the page's formatting, the main text but ignores(or convert badly) any embedded pictures, ...
+  * and basic .sdw files, i.e. it only tries to retrieve the page's formatting, the main text but ignores(or converts badly) any embedded pictures, ...
 * a online converter(which is better) can be find at [http://oooconv.free.fr/oooconv/oooconv_en.html](http://oooconv.free.fr/oooconv/oooconv_en.html).
 
 ## Developers:
