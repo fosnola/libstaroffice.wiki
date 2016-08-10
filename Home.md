@@ -1,6 +1,6 @@
 ## Introduction:
 
-Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wikipedia.org/wiki/StarOffice) files ; it is based on [librevenge](https://sourceforge.net/p/libwpd/wiki/librevenge/) (see [Document Liberation Project](http://www.documentliberation.org/projects/))).
+Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wikipedia.org/wiki/StarOffice) files ; it is based on [librevenge](https://sourceforge.net/p/libwpd/wiki/librevenge/) (see [Document Liberation Project](http://www.documentliberation.org/projects/)) ).
 
 **Note:**
 * actually it is only at the early stages, it may be used to convert:
