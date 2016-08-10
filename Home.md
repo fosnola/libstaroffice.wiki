@@ -16,18 +16,15 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
 
 1. **.sda** v3-v5 files: try to retrieve the different shapes, graphics, ... 
 2. **.sdc** v3-v5 files: try only to retrieve the sheets' main content and graphics
-
-* the cells' text, value and formula with their formatting,
-* the column widths and the row heights,
-* the sheets' names,
-* the cells' comments,
-* the header/footer contents,
-* some embedded graphic and *small text* zone
-
+  * the cells' text, value and formula with their formatting,
+  * the column widths and the row heights,
+  * the sheets' names,
+  * the cells' comments,
+  * the header/footer contents,
+  * some embedded graphic and *small text* zone
 3. **.sdw** v3-v5 files: try only to retrieve the main text zone, i.e.
-
-* the page formatting, the header/footer
-* the main text zone
-* the annotation, the fields, the list but not the outline, ...
-* some tables in v3 are retrieved but not their formatting, 
-* some pictures, ... are retrieved but there positions, size is still bad.
+  * the page formatting, the header/footer
+  * the main text zone
+  * the annotation, the fields, the list but not the outline, ...
+  * some tables in v3 are retrieved but not their formatting, 
+  * some pictures, ... are retrieved but there positions, size is still bad.
