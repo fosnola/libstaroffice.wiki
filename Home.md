@@ -25,6 +25,7 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
 * some embedded graphic and *small text* zone
 
 3. **.sdw** v3-v5 files: try only to retrieve the main text zone, i.e.
+
 * the page formatting, the header/footer
 * the main text zone
 * the annotation, the fields, the list but not the outline, ...
