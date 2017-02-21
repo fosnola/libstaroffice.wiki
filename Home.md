@@ -6,7 +6,8 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
 * actually it is only at the early stages, it may be used to convert:
   * .sdc spreadsheet's files but it still ignores any macros, any embedded charts,
   * .sda/sdg graphic's files,
-  * and basic .sdw files, i.e. it only tries to retrieve the page's formatting, the main text but ignores(or converts badly) any embedded pictures, ...
+  * .sdd files created by StarImpress,
+  * and basic .sdw files, i.e. it only tries to retrieve the page's formatting, the main text and the tables but ignores(or converts badly) any embedded pictures, ...
 * a online converter(which is better) can be find at [http://oooconv.free.fr/oooconv/oooconv_en.html](http://oooconv.free.fr/oooconv/oooconv_en.html).
 
 ## Developers:
@@ -22,9 +23,10 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
   * the cells' comments,
   * the header/footer contents,
   * some embedded graphic and *small text* zone
-3. **.sdw** v3-v5 files: try only to retrieve the main text zone, i.e.
+3. **.sdd** v3-v5 files: try to retrieve the different shapes, graphics, ... but not the animation
+4. **.sdw** v3-v5 files: try only to retrieve the main text zone, i.e.
   * the page formatting, the header/footer
   * the main text zone
-  * the annotations, the fields, the lists but not the outline, ...
-  * some tables in v3 are retrieved but not their formatting, 
+  * the tables,
+  * the annotations, the fields, the lists, the outlines (but not their formatting), ...
   * some pictures, ... are retrieved but there positions, size is still bad.
