@@ -11,7 +11,7 @@ Libstaroffice is a new project for converting [StarOffice v1-v5](https://en.wiki
 * a online converter(which is better) can be find at [http://oooconv.free.fr/oooconv/oooconv_en.html](http://oooconv.free.fr/oooconv/oooconv_en.html).
 
 ## How to use as an end-user:
-This project produces a library (for programmers) and a console-based document converter, so most people should wait a while until libstaroffice is integrated into a word processor, such as LibreOffice. However, brave or impatient souls can check out git, compile it, and use the sd2html or sd2odf program.
+This project produces a library (for programmers) and a console-based document converter, so most people should wait a while until libstaroffice is integrated into a word processor, such as LibreOffice. However, brave or impatient souls can check out git, compile it, and use the sdw2html or sd2odf program.
 
 ## Developers:
   see [https://github.com/fosnola/libstaroffice/wiki/Developers](https://github.com/fosnola/libstaroffice/wiki/Developers)
